@@ -6,7 +6,7 @@
 ## **Send message ():** A stack block that sends a message to the iframe that can be received with the onmessage event.
 ## **iframe message:** A reporter block that gets the last received message. Defaults to an empty string.
 
-***
+\n
 
 ## **iframe element:** A reporter block that gets the iframe element, or an empty iframe if there is no iframe element. There is no way to directly use this without another extension.
 ## **Stylize iframe using CSS ():** Overrides stylesheet. Use the px unit to set the position/width relative to the grid.
