@@ -15,7 +15,7 @@ iframe+ by kilgorezer is a TurboWarp extension that adds functionality to the if
 **iframe+ version:** Current version of iframe+
 
 ## Usage:
-Copy this code into the text section on load custom extension:
+Copy this code into the text section on load custom extension:\
 `(function (Scratch) {
   "use strict";
   // This is a loader that automatically loads the extension from GitHub.
