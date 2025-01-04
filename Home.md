@@ -1,5 +1,8 @@
 # Welcome to the iframe+ wiki!
 
+## Description:
+iframe+ by kilgorezer is a TurboWarp extension that adds functionality to the iframe extension, targeted towards advanced users.
+
 ## Blocks:
 **When message received:** A hat block that runs when a message is sent from the iframe using window.parent.postMessage.\
 **Send message ():** A stack block that sends a message to the iframe that can be received with the onmessage event.\
