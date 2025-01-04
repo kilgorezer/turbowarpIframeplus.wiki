@@ -12,3 +12,4 @@ iframe+ by kilgorezer is a TurboWarp extension that adds functionality to the if
 **Stylize iframe using CSS ():** Overrides stylesheet. Use the px unit to set the position/width relative to the grid.\
 **Enable iframe transparency:** Forces the background to be white.\
 **Disable iframe transparency:** Forces the background to be transparent.\
+**iframe+ version:** Current version of iframe+
