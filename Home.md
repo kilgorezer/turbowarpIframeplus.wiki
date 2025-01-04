@@ -1,6 +1,6 @@
 # Welcome to the iframe+ wiki!
 
-Blocks:
+## Blocks:
 
 **When message received:** A hat block that runs when a message is sent from the iframe using window.parent.postMessage.\
 **Send message ():** A stack block that sends a message to the iframe that can be received with the onmessage event.\
