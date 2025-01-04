@@ -14,5 +14,5 @@ iframe+ by kilgorezer is a TurboWarp extension that adds functionality to the if
 **Disable iframe transparency:** Forces the background to be transparent.\
 **iframe+ version:** Current version of iframe+
 
-## Installation:
-Currently, you need to download the file or copy its contents and add it manually due to the fact it contains hat blocks. This extension may be added to TurboWarp in the future.
+## Usage:
+Load this extension: https://github.com/kilgorezer/turbowarpIframeplus/raw/refs/heads/main/loader.js
