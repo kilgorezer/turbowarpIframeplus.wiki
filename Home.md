@@ -4,8 +4,8 @@
 iframe+ by kilgorezer is a TurboWarp extension that adds functionality to the iframe extension, targeted towards advanced users.
 
 ## Load Extension:
-https://tinyurl.com/iframeplus \
-Copy the source code from here and paste it into the text section on TurboWarp: https://raw.githubusercontent.com/kilgorezer/turbowarpIframeplus/main/iframeplus.js
+Load the contents of this file as unsandboxed: https://raw.githubusercontent.com/kilgorezer/turbowarpIframeplus/main/iframeplus.js \
+If you don't know how, you should not be using iframe+.
 
 ## Blocks:
 **When message received:** A hat block that runs when a message is sent from the iframe using window.parent.postMessage.\
