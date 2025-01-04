@@ -3,6 +3,10 @@
 ## Description:
 iframe+ by kilgorezer is a TurboWarp extension that adds functionality to the iframe extension, targeted towards advanced users.
 
+## Installation:
+Copy this code into the text section on load custom extension:\
+`(function(Scratch){'use strict';Scratch.fetch('https://raw.githubusercontent.com/kilgorezer/turbowarpIframeplus/main/iframeplus.js').then(function(response){return response.text()}).then(function(data){data.constructor.constructor(data)()})})(Scratch);`\
+
 ## Blocks:
 **When message received:** A hat block that runs when a message is sent from the iframe using window.parent.postMessage.\
 **Send message ():** A stack block that sends a message to the iframe that can be received with the onmessage event.\
@@ -13,7 +17,3 @@ iframe+ by kilgorezer is a TurboWarp extension that adds functionality to the if
 **Enable iframe transparency:** Forces the background to be white.\
 **Disable iframe transparency:** Forces the background to be transparent.\
 **iframe+ version:** Current version of iframe+
-
-## Usage:
-Copy this code into the text section on load custom extension:\
-`(function(Scratch){'use strict';Scratch.fetch('https://raw.githubusercontent.com/kilgorezer/turbowarpIframeplus/main/iframeplus.js').then(function(response){return response.text()}).then(function(data){data.constructor.constructor(data)()})})(Scratch);`\
