@@ -15,4 +15,19 @@ iframe+ by kilgorezer is a TurboWarp extension that adds functionality to the if
 **iframe+ version:** Current version of iframe+
 
 ## Usage:
-Load this extension: https://github.com/kilgorezer/turbowarpIframeplus/raw/refs/heads/main/loader.js
+Copy this code into the text section on load custom extension:
+`(function (Scratch) {
+  "use strict";
+  // This is a loader that automatically loads the extension from GitHub.
+  Scratch.extensions.unsandboxed = true
+  Scratch.fetch(
+    "https://raw.githubusercontent.com/kilgorezer/turbowarpIframeplus/main/iframeplus.js",
+  )
+    .then(function (response) {
+      return response.text();
+    })
+    .then(function (data) {
+      new Scratch.constructor.constructor(data)(); // Bypasses sandboxed mode.
+    });
+})(Scratch);
+`
