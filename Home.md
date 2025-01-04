@@ -5,8 +5,7 @@ iframe+ by kilgorezer is a TurboWarp extension that adds functionality to the if
 
 ## Load Extension:
 https://tinyurl.com/iframeplus \
-Or, to add it to your project, load this code as text:\
-`Scratch.fetch("https://raw.githubusercontent.com/kilgorezer/turbowarpIframeplus/main/iframeplus.js").then((r)=>r.text()).then((d)=>{eval(d)})`
+Copy the source code from here and paste it into the text section on TurboWarp: https://raw.githubusercontent.com/kilgorezer/turbowarpIframeplus/main/iframeplus.js
 
 ## Blocks:
 **When message received:** A hat block that runs when a message is sent from the iframe using window.parent.postMessage.\
